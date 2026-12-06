@@ -15,7 +15,7 @@
 Currently, I am expanding/maintaining a home lab on an optiplex 5050 running proxmox as my virtualization solution.
 ### Scripts 🧑‍💻
 Auto user generator
-IP Address finder
+[IP Address Geolocation](https://github.com/Daedali/IPGeolocation)
 
 ## Socials
 [LinkedIn](https://www.linkedin.com/in/daedali/)
