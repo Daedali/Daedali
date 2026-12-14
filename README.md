@@ -12,7 +12,11 @@
 
 ## Projects ⚙️
 ### Homelab 🖥️
-Currently, I am expanding/maintaining a home lab on an optiplex 5050 running proxmox as my virtualization solution.
+Currently, I am expanding/maintaining a home lab on an optiplex 5050 running proxmox as my virtualization solution. I use tailscale as a remote access zero trust solution. 
+
+<img width="1144" height="1121" alt="image" src="https://github.com/user-attachments/assets/04d9afcd-d6da-40b1-8fbd-379f4f446977" />
+
+
 ### Scripts 🧑‍💻
 Auto user generator
 | [IP Address Geolocation](https://github.com/Daedali/IPGeolocation)
